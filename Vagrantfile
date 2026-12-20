@@ -2,8 +2,8 @@ Vagrant.configure("2") do |config|
   # Usa una imagen ligera de Ubuntu 22.04
   config.vm.box = "ubuntu/jammy64"
   
-  # Configuración de red (accesible via IP)
-  config.vm.network "private_network", ip: "192.168.0.100"
+  # Configuración de red (DHCP)
+  config.vm.network "public_network"
   
   # Provisionamiento con Shell
   config.vm.provision "shell", inline: <<-SHELL
